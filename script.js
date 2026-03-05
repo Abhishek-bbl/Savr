@@ -37,9 +37,11 @@ document.getElementById("compareBtn").addEventListener("click", function () {
   // Step 3 — after 1.2 seconds, show actual results
   setTimeout(() => {
 
-    const olaPrice = Math.floor(Math.random() * 200) + 100;
-    const uberPrice = Math.floor(Math.random() * 200) + 100;
-    const rapidoPrice = Math.floor(Math.random() * 200) + 100;
+    const distance = Math.floor(Math.random() * 15) + 3;
+
+const olaPrice = distance * 14 + Math.floor(Math.random() * 20);
+const uberPrice = distance * 16 + Math.floor(Math.random() * 20);
+const rapidoPrice = distance * 12 + Math.floor(Math.random() * 20);
 
     const cheapest = Math.min(olaPrice, uberPrice, rapidoPrice);
 
